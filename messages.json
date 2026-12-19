@@ -1,0 +1,12 @@
+[
+  { "id": 1, "text": "I was charged twice for my subscription this month. Can you refund one of them?", "category": "billing" },
+  { "id": 2, "text": "The export button does nothing when I click it. I've tried Chrome and Safari.", "category": "bug" },
+  { "id": 3, "text": "How do I change the email address on my account? I don't use my old one anymore.", "category": "account" },
+  { "id": 4, "text": "It would be great if I could schedule reports to be emailed every Monday.", "category": "feature request" },
+  { "id": 5, "text": "Your app crashed during checkout and now I see a pending charge but no order.", "category": "bug" },
+  { "id": 6, "text": "I keep getting logged out every few minutes, even with 'remember me' checked.", "category": "bug" },
+  { "id": 7, "text": "Can I switch from the monthly plan to yearly and get the discount?", "category": "billing" },
+  { "id": 8, "text": "Please add dark mode. My eyes hurt using this at night.", "category": "feature request" },
+  { "id": 9, "text": "My teammate left the company. How do I remove her and transfer her projects to me?", "category": "account" },
+  { "id": 10, "text": "The dashboard shows last week's numbers even after I refresh.", "category": "bug" }
+]
