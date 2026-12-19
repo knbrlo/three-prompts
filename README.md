@@ -56,5 +56,5 @@ Or skip steps 4 and 5 and set `ANTHROPIC_API_KEY` instead.
 
 ## Status
 - [x] 10 messages, labeled by hand
-- [ ] First call: the vague prompt on one message
+- [x] First call: the vague prompt on one message
 - [ ] All three prompts on all 10 messages, scored. 
