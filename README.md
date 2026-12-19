@@ -33,8 +33,19 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Then sign in with `ant auth login`, or set `ANTHROPIC_API_KEY`.
+4. Install Anthropic's command line tool, once per Mac. It's not a Python package, so the venv doesn't matter here:
 
+```bash
+brew install anthropics/tap/ant
+```
+
+5. Sign in to the Claude Console. It opens your browser. The Console is a separate account from claude.ai, and API calls are billed to it:
+
+```bash
+ant auth login
+```
+
+Or skip steps 4 and 5 and set `ANTHROPIC_API_KEY` instead. 
 
 ## Troubleshooting
 
