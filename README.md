@@ -59,6 +59,16 @@ set -a && source .env && set +a
 
 Git ignores `.env`, so your key is never committed. 
 
+## Run It
+
+From the project folder:
+
+```bash
+.venv/bin/python run.py
+```
+
+It worked if you see `Message:`, `Stop reason:` and `Answer:`.
+
 ## Troubleshooting
 
 - **`command not found: python`:** Macs have no plain `python` command. Type `python3.13`, exactly as written. 
