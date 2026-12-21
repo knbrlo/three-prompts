@@ -45,7 +45,19 @@ brew install anthropics/tap/ant
 ant auth login
 ```
 
-Or skip steps 4 and 5 and set `ANTHROPIC_API_KEY` instead. 
+Or skip steps 4 and 5 and use an API key. Make a file named `.env` in the project folder with this one line:
+
+```bash
+ANTHROPIC_API_KEY=your-key-here
+```
+
+Then load it. Each new terminal needs this again.
+
+```bash
+set -a && source .env && set +a
+```
+
+Git ignores `.env`, so your key is never committed. 
 
 ## Troubleshooting
 
