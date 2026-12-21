@@ -12,6 +12,8 @@ client = anthropic.Anthropic()
 with open("messages.json") as f:
     messages = json.load(f)
 
+score = 0
+
 for message in messages:
     response = client.messages.create(
         model = "claude-haiku-5-5",
@@ -25,3 +27,7 @@ for message in messages:
         if block.type == "text":
             answer = block.text.strip().lower()
             print(message["id"], message["category"], "|",  answer)
+            if answer == message["category"]:
+                score+= 1
+
+print("Score:", score, "out of", len(messages))
