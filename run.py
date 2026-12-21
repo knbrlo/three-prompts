@@ -2,6 +2,11 @@ import json
 
 import anthropic
 
+CLEAR="""Sort this customer support message into one category: 
+billing, bug, account, or feature request. 
+
+Answer with only the category."""
+
 client = anthropic.Anthropic()
 
 with open("messages.json") as f:
@@ -13,7 +18,7 @@ response = client.messages.create(
     model = "claude-haiku-5-5",
     max_tokens=1024,
     messages=[
-        {"role": "user", "content": f"What is this about?\n\n{first['text']}"}
+        {"role": "user", "content": f"{CLEAR}\n\n{first['text']}"}
     ],
 )
 
