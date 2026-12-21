@@ -12,19 +12,15 @@ client = anthropic.Anthropic()
 with open("messages.json") as f:
     messages = json.load(f)
 
-first = messages[0]
+for message in messages:
+    response = client.messages.create(
+        model = "claude-haiku-5-5",
+        max_tokens=1024,
+        messages=[
+            {"role": "user", "content": f"{CLEAR}\n\n{message['text']}"}
+        ],
+    )
 
-response = client.messages.create(
-    model = "claude-haiku-5-5",
-    max_tokens=1024,
-    messages=[
-        {"role": "user", "content": f"{CLEAR}\n\n{first['text']}"}
-    ],
-)
-
-print("Message:", first["text"])
-print("Stop reason:", response.stop_reason)
-
-for block in response.content:
-    if block.type == "text":
-        print("Answer:", block.text)
+    for block in response.content:
+        if block.type == "text":
+            print(message["id"], message["category"], "|",  block.text)
