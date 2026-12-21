@@ -23,4 +23,5 @@ for message in messages:
 
     for block in response.content:
         if block.type == "text":
-            print(message["id"], message["category"], "|",  block.text)
+            answer = block.text.strip().lower()
+            print(message["id"], message["category"], "|",  answer)
